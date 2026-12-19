@@ -1,0 +1,14 @@
+
+services:
+  frontend:
+    image: nginx
+    depends_on:
+      - backend
+
+  backend:
+    image: python
+    depends_on:
+      - database
+
+  database:
+    image: postgres
